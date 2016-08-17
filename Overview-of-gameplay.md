@@ -1,4 +1,5 @@
 #Overview of Gameplay
+##Introduction
 Battleship is a turn-based game about guessing where your opponent has placed their ships on a grid based board, with each row and column being represented by a letter and a number, with the objective being finding every ship, and sinking it, before your opponent finds and sinks yours.
 
 ##Starting conditions
