@@ -1,4 +1,5 @@
 # **Assets**
+### Written by Leon Chan and Jesse Bell
 
 Menu items
 * Buttons (idle, pressed)
