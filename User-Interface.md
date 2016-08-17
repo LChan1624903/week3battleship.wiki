@@ -2,7 +2,7 @@ there will be 2 different User interfaces in the game, the main menu and the int
 
 **Main menu**
 
-Main menu will consist of several buttons for navigation. these include buttons for Play, Options, and Quit. The play button to lead into a selection screen for either 'vs AI' and 'vs player 2'. The options menu will have section for different menu options such as graphics details, language and sound.
+Main menu will consist of several buttons for navigation. these include buttons for Play, high-score, Options, Credits, and Quit. The play button to lead into a selection screen for either 'vs AI' and 'vs player 2'. The options menu will have section for different menu options such as graphics details, language and sound.
 
 **during play**
 
