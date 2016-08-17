@@ -14,4 +14,4 @@ Sound
 * button click
 * shot sound
 * shot impact sound (empty, hit)
-* background music
+* background music (Main menu, during game)
