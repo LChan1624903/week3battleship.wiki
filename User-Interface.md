@@ -1,3 +1,5 @@
+### Written by Leon Chan
+
 there will be 2 different User interfaces in the game, the main menu and the interface during play.
 
 **Main menu**
