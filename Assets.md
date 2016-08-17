@@ -7,10 +7,9 @@ Menu items
 * Title text
 
 Game board
-* Primary game board background
-* Secondary game board background
-* Grid tile art(default, shot empty, shot piece - unique for each piece and section).
-* Ship graphics
+* Background for primary and secondary game board
+* Secondary board grid art (default, hit, miss)
+* Primary board grid art(default, hit, miss, ships - unique for each piece and section).
 
 Sound
 * Button click
