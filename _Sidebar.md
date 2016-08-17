@@ -1,0 +1,1 @@
+This wiki is for our Battleship game. It details the game, team members, screenshots, assets & user interface. 
