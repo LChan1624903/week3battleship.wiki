@@ -1,3 +1,6 @@
+# Gameplay 
+## Written by Alec Bramham
+
 Each grid will be 10x10 squares, as has been the case for many Battleship games. The grid references will be A-J on the X axis, and 1-10 on the Y axis. Ships have to be placed fully inside the grid. There cannot be one or two segments of a ship outside the grid. Firing shots will be done by either clicking the mouse on the square you wish to target, or typing in a grid reference (eg. F5).
 
 When a player selects a square to target, the game will run an if statement. (pseudocode below)
