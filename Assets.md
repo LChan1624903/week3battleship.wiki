@@ -2,6 +2,7 @@
 
 Menu items
 * buttons (idle, pressed)
+* Font files
 * background
 * Title text
 
