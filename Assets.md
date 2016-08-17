@@ -9,6 +9,7 @@ Menu items
 Game board
 * Game board background
 * grid tile art(default, shot empty, shot piece - unique for each piece and section).
+* Ship graphics
 
 Sound
 * button click
