@@ -8,7 +8,7 @@ Menu items
 * Title text
 
 Game board
-* Background for primary and secondary game board
+* Background for primary and secondary game board (ocean with radar lines?)
 * Secondary board grid art (default, hit, miss)
 * Primary board grid art(default, hit, miss, ships - unique for each piece and section).
 
@@ -19,3 +19,4 @@ Sound
 * Victory sound effect
 * Game lost sound effect
 * Background music (Main menu, during game)
+* Intermittent sonar bleeps?
