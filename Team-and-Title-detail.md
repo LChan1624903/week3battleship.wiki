@@ -14,3 +14,7 @@ _Alec Bramham_
 _Leon Chan_
 * Github: LChan1624903
 * Student ID: 1624903
+
+_Jesse Bell_
+* Github: jjbell150
+* Student ID: 101101315
