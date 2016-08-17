@@ -1,4 +1,5 @@
 # Battleship Gameplay Overview
+## Written by Alec Bramham
 
 The game we are making is based on the popular pen/paper, and now board game, Battleship.
 
