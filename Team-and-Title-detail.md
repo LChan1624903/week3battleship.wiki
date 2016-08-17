@@ -11,6 +11,6 @@ _Alec Bramham_
 * Github: alecbramham
 * Student ID: 100600701
 
-_Leon Chan
+_Leon Chan_
 * Github: LChan1624903
 * Student ID: 1624903
