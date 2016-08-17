@@ -1,18 +1,21 @@
 # **Assets**
 
 Menu items
-* buttons (idle, pressed)
+* Buttons (idle, pressed)
 * Font files
-* background
+* Background
 * Title text
 
 Game board
-* Game board background
-* grid tile art(default, shot empty, shot piece - unique for each piece and section).
+* Primary game board background
+* Secondary game board background
+* Grid tile art(default, shot empty, shot piece - unique for each piece and section).
 * Ship graphics
 
 Sound
-* button click
-* shot sound
-* shot impact sound (empty, hit)
-* background music (Main menu, during game)
+* Button click
+* Shot sound
+* Shot impact sound (empty, hit)
+* Victory sound effect
+* Game lost sound effect
+* Background music (Main menu, during game)
