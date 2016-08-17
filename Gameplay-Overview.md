@@ -18,3 +18,5 @@ The early part of the game is very guess heavy. Once a player gets a hit, howeve
 
 # Game Specifics
 This game of battleship will function identically to the physical game. Players will be able to see their two grids, but not their opponents. Each shot they take will be registered to their primary board, and their opponent's secondary board. The visual style will take cues from some of the board games that have been released. (blue backgrounds, radars, dials around the outside)
+
+Sound effects will most likely include a splash sound for misses, an explosion for hits, and intermittent radar sounds.
