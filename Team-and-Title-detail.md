@@ -1,4 +1,5 @@
 # Game Title - Battleship
+### Written by Alec Bramham, Leon Chan, Jesse Bell
 
 The aim of Battleship is to use guesswork to locate & destroy your opponent's ships.
 
