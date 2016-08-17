@@ -1,1 +1,1 @@
-Welcome to the week3battleship wiki!
+Welcome to the Battleship wiki!
