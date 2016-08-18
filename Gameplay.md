@@ -8,5 +8,7 @@ When a player selects a square to target, the game will run an if statement. (ps
 > change the state of that square to "Red"  
 > else if the targeted square does not intersect with an enemy ship  
 > change the state of that square to "White"  
+> else if the targeted square already has state "Red" or "White"
+> tell the user that their selection is invalid  
 > else tell the user that their selection is invalid.
 
