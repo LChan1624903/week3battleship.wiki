@@ -8,7 +8,7 @@ Menu items
 * Title text
 
 Game board
-* Background for primary and secondary game board (ocean with radar lines?)
+* Background for primary and secondary game board (ocean with green concentric radar circles?)
 * Secondary board grid art (default, hit, miss)
 * Primary board grid art(default, hit, miss, ships - unique for each piece and section).
 
