@@ -1,1 +1,1 @@
-Welcome to the Battleship wiki!
+This wiki contains an overview of the features of our battleship game. 
